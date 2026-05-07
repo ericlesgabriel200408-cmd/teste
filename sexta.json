@@ -1,0 +1,23 @@
+[
+    {
+        "data": "12/04/2026",
+        "tipo": "Aluguel",
+        "categoria": "1",
+        "valor": 1200.0,
+        "descricao": "Gasto Mensal"
+    },
+    {
+        "data": "12/04/2026",
+        "tipo": "Aluguel",
+        "categoria": "Gasto",
+        "valor": 1.2,
+        "descricao": "Gasto Mensal"
+    },
+    {
+        "data": "23/9/2000",
+        "tipo": "Renda",
+        "categoria": "Sal\u00e1rio",
+        "valor": 2.4,
+        "descricao": "Sal\u00e1rio mensal"
+    }
+]
